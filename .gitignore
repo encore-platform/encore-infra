@@ -1,0 +1,22 @@
+### Environment / Secrets ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+### Docker volume data ###
+data/
+volumes/
+
+### Logs ###
+logs/
+*.log
+
+### IDE ###
+.idea/
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
